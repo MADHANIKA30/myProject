@@ -13,7 +13,7 @@ dotenv.config();
 const app = express();
 
 app.use(cors({
-  origin: "https://my-project-beige-kappa-93.vercel.app/"
+  origin: "https://my-project-beige-kappa-93.vercel.app"
 }));
 
 app.use(express.json());
